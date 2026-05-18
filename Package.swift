@@ -9,11 +9,11 @@ let package = Package(
             targets: ["MapLibre"])
     ],
     dependencies: [
-    ],    
+    ],
     targets: [
         .binaryTarget(
             name: "MapLibre",
-            url: "https://github.com/maplibre/maplibre-native/releases/download/ios-v6.26.0-pre6aa804f7e2f2c91d57e838cca9ddaf14d8101462/MapLibre.dynamic.xcframework.zip",
-            checksum: "44f96c30b3fd595c6f514ac65a40594e8474ac2f5be6352d1a07c4cd644cd54c")
+            url: "https://github.com/plawinpaul-cmd/maplibre-gl-native-distribution-catalyst/releases/download/6.25.0-bailar1/MapLibre.xcframework.zip",
+            checksum: "770981752f974f486fa69dd49c979d031dbc74e54e030b4aa651783d668340e1")
     ]
 )
