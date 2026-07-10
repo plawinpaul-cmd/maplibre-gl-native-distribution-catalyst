@@ -13,7 +13,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MapLibre",
-            url: "https://github.com/plawinpaul-cmd/maplibre-gl-native-distribution-catalyst/releases/download/6.25.0-bailar2/MapLibre.xcframework.zip",
-            checksum: "65e76f3bfa83fb2bce51e4c50abb06b0c5456d921d2a5280a89e181723779a82")
+            url: "https://github.com/plawinpaul-cmd/maplibre-gl-native-distribution-catalyst/releases/download/6.26.0-bailar1/MapLibre.xcframework.zip",
+            checksum: "e717d57c1adc4af0483866f49132cb374d7f10fc16435cd83cccd72b1ddda3fe")
     ]
 )
